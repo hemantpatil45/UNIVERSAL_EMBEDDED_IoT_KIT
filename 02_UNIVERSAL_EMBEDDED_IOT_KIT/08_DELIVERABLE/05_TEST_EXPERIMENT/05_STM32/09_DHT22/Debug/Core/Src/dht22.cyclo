@@ -1,0 +1,7 @@
+../Core/Src/dht22.c:3:13:dwt_init	1
+../Core/Src/dht22.c:10:13:delay_us	2
+../Core/Src/dht22.c:17:13:set_pin_output	1
+../Core/Src/dht22.c:27:13:set_pin_input	1
+../Core/Src/dht22.c:36:13:wait_for_level	3
+../Core/Src/dht22.c:49:6:DHT22_Init	1
+../Core/Src/dht22.c:58:6:DHT22_Read	11

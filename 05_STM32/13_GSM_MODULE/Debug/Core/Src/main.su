@@ -1,0 +1,15 @@
+../Core/Src/main.c:78:13:PC_Print	16	static
+../Core/Src/main.c:83:13:Show_Screen	24	static
+../Core/Src/main.c:93:13:Welcome_Screen	8	static
+../Core/Src/main.c:104:13:Title_Screen	8	static
+../Core/Src/main.c:113:13:GSM_Clear_UART	16	static
+../Core/Src/main.c:121:13:GSM_Read_Response	40	static
+../Core/Src/main.c:151:13:GSM_Send_AT	24	static
+../Core/Src/main.c:169:13:GSM_Is_Registered	80	static
+../Core/Src/main.c:190:5:main	248	static
+../Core/Src/main.c:387:6:SystemClock_Config	88	static
+../Core/Src/main.c:428:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:476:13:MX_USART1_UART_Init	8	static
+../Core/Src/main.c:524:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:572:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:629:6:Error_Handler	4	static,ignoring_inline_asm

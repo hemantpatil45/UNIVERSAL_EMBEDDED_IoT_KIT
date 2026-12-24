@@ -1,0 +1,11 @@
+../Core/Src/main.c:75:13:UART_Print	1
+../Core/Src/main.c:80:13:Welcome_Screen	1
+../Core/Src/main.c:91:13:Title_Screen	1
+../Core/Src/main.c:100:13:CAN_Setup	1
+../Core/Src/main.c:126:5:main	9
+../Core/Src/main.c:277:6:SystemClock_Config	3
+../Core/Src/main.c:318:13:MX_FDCAN1_Init	2
+../Core/Src/main.c:361:13:MX_I2C1_Init	4
+../Core/Src/main.c:409:13:MX_USART1_UART_Init	5
+../Core/Src/main.c:457:13:MX_GPIO_Init	1
+../Core/Src/main.c:514:6:Error_Handler	1

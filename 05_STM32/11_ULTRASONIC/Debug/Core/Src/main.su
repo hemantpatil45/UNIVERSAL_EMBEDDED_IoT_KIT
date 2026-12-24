@@ -1,0 +1,10 @@
+../Core/Src/main.c:67:13:DWT_Init	4	static
+../Core/Src/main.c:74:13:Delay_us	24	static
+../Core/Src/main.c:81:13:UART_Print	16	static
+../Core/Src/main.c:87:16:Get_Distance_x10	32	static
+../Core/Src/main.c:134:5:main	64	static
+../Core/Src/main.c:213:6:SystemClock_Config	88	static
+../Core/Src/main.c:254:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:302:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:350:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:406:6:Error_Handler	4	static,ignoring_inline_asm

@@ -1,0 +1,7 @@
+../Core/Src/dht22.c:3:13:dwt_init	4	static
+../Core/Src/dht22.c:10:13:delay_us	24	static
+../Core/Src/dht22.c:17:13:set_pin_output	40	static
+../Core/Src/dht22.c:27:13:set_pin_input	40	static
+../Core/Src/dht22.c:36:13:wait_for_level	32	static
+../Core/Src/dht22.c:49:6:DHT22_Init	24	static
+../Core/Src/dht22.c:58:6:DHT22_Read	48	static,ignoring_inline_asm

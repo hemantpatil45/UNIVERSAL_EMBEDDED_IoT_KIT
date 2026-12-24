@@ -1,0 +1,380 @@
+******************************************************************************
+            TI ARM Clang Linker PC v4.0.4                      
+******************************************************************************
+>> Linked Tue Nov 24 12:24:10 2026
+
+OUTPUT FILE NAME:   <01_OLED_DISPLAY.out>
+ENTRY POINT SYMBOL: "_c_int00_noargs"  address: 00000a6d
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+  FLASH                 00000000   00020000  00000db8  0001f248  R  X
+  SRAM                  20200000   00008000  00000602  000079fe  RW X
+  BCR_CONFIG            41c00000   000000ff  00000000  000000ff  R   
+  BSL_CONFIG            41c00100   00000080  00000000  00000080  R   
+
+
+SEGMENT ALLOCATION MAP
+
+run origin  load origin   length   init length attrs members
+----------  ----------- ---------- ----------- ----- -------
+00000000    00000000    00000db8   00000db8    r-x
+  00000000    00000000    000000c0   000000c0    r-- .intvecs
+  000000c0    000000c0    00000a98   00000a98    r-x .text
+  00000b58    00000b58    00000230   00000230    r-- .rodata
+  00000d88    00000d88    00000030   00000030    r-- .cinit
+20200000    20200000    00000402   00000000    rw-
+  20200000    20200000    00000400   00000000    rw- .bss
+  20200400    20200400    00000002   00000000    rw- .data
+20207e00    20207e00    00000200   00000000    rw-
+  20207e00    20207e00    00000200   00000000    rw- .stack
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+.intvecs   0    00000000    000000c0     
+                  00000000    000000c0     startup_mspm0g350x_ticlang.o (.intvecs)
+
+.text      0    000000c0    00000a98     
+                  000000c0    00000268     SH1106.o (.text.OLED_Init)
+                  00000328    0000019c     MY_I2C.o (.text.I2C_Write)
+                  000004c4    00000180     SH1106.o (.text.OLED_Update)
+                  00000644    000000b8     main.o (.text.main)
+                  000006fc    000000b4     SH1106.o (.text.OLED_Print)
+                  000007b0    0000009a     libc.a : memcpy16.S.obj (.text:memcpy)
+                  0000084a    00000002     startup_mspm0g350x_ticlang.o (.text.Default_Handler)
+                  0000084c    0000007c     libc.a : copy_decompress_lzss.c.obj (.text:decompress:lzss)
+                  000008c8    00000062            : memset16.S.obj (.text:memset)
+                  0000092a    00000002     --HOLE-- [fill = 0]
+                  0000092c    0000005c     ti_msp_dl_config.o (.text.SYSCFG_DL_I2C_0_init)
+                  00000988    00000048     ti_msp_dl_config.o (.text.SYSCFG_DL_SYSCTL_init)
+                  000009d0    0000003c     libc.a : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit)
+                  00000a0c    00000034     ti_msp_dl_config.o (.text.SYSCFG_DL_initPower)
+                  00000a40    0000002c     ti_msp_dl_config.o (.text.SYSCFG_DL_GPIO_init)
+                  00000a6c    00000028     libc.a : boot_cortex_m.c.obj (.text:_c_int00_noargs)
+                  00000a94    00000026     driverlib.a : dl_i2c.o (.text.DL_I2C_setClockConfig)
+                  00000aba    00000002     --HOLE-- [fill = 0]
+                  00000abc    00000018     SH1106.o (.text.OLED_Clear)
+                  00000ad4    00000018     SH1106.o (.text.OLED_SetCursor)
+                  00000aec    00000014     ti_msp_dl_config.o (.text.SYSCFG_DL_init)
+                  00000b00    00000012     libc.a : copy_decompress_none.c.obj (.text:decompress:none)
+                  00000b12    00000010            : copy_zero_init.c.obj (.text:decompress:ZI)
+                  00000b22    00000002     --HOLE-- [fill = 0]
+                  00000b24    0000000c     libclang_rt.builtins.a : aeabi_memset.S.obj (.text.__aeabi_memclr)
+                  00000b30    0000000a     driverlib.a : dl_common.o (.text.DL_Common_delayCycles)
+                  00000b3a    00000002     --HOLE-- [fill = 0]
+                  00000b3c    00000008     libclang_rt.builtins.a : aeabi_memcpy.S.obj (.text.__aeabi_memcpy)
+                  00000b44    00000006     libc.a : exit.c.obj (.text:abort)
+                  00000b4a    00000004     libsysbm.a : hostexit.c.obj (.text.HOSTexit)
+                  00000b4e    00000004     startup_mspm0g350x_ticlang.o (.text.Reset_Handler)
+                  00000b52    00000004     libc.a : pre_init.c.obj (.text._system_pre_init)
+                  00000b56    00000002     --HOLE-- [fill = 0]
+
+.cinit     0    00000d88    00000030     
+                  00000d88    0000000c     (__TI_handler_table)
+                  00000d94    00000008     (.cinit..bss.load) [load image, compression = zero_init]
+                  00000d9c    00000006     (.cinit..data.load) [load image, compression = lzss]
+                  00000da2    00000002     --HOLE-- [fill = 0]
+                  00000da4    00000010     (__TI_cinit_table)
+                  00000db4    00000004     --HOLE-- [fill = 0]
+
+.rodata    0    00000b58    00000230     
+                  00000b58    000001c7     SH1106.o (.rodata.Font5x7)
+                  00000d1f    00000013     main.o (.rodata.str1.2846389346932560359.1)
+                  00000d32    00000011     main.o (.rodata.str1.12180500075719773345.1)
+                  00000d43    00000011     main.o (.rodata.str1.18227636981041470289.1)
+                  00000d54    0000000d     main.o (.rodata.str1.17100691992556644108.1)
+                  00000d61    0000000b     main.o (.rodata.str1.15159059442110792349.1)
+                  00000d6c    0000000b     main.o (.rodata.str1.288608917962107522.1)
+                  00000d77    0000000a     main.o (.rodata.str1.8154729771448623357.1)
+                  00000d81    00000002     ti_msp_dl_config.o (.rodata.gI2C_0ClockConfig)
+                  00000d83    00000005     --HOLE-- [fill = 0]
+
+.init_array 
+*          0    00000000    00000000     UNINITIALIZED
+
+.binit     0    00000000    00000000     
+
+.bss       0    20200000    00000400     UNINITIALIZED
+                  20200000    00000400     SH1106.o (.bss.OLED_Buffer)
+
+.data      0    20200400    00000002     UNINITIALIZED
+                  20200400    00000001     SH1106.o (.data.cursor_x)
+                  20200401    00000001     SH1106.o (.data.cursor_y)
+
+.stack     0    20207e00    00000200     UNINITIALIZED
+                  20207e00    00000004     libc.a : boot_cortex_m.c.obj (.stack)
+                  20207e04    000001fc     --HOLE--
+
+__llvm_prf_cnts 
+*          0    20200000    00000000     UNINITIALIZED
+
+__llvm_prf_bits 
+*          0    20200000    00000000     UNINITIALIZED
+
+MODULE SUMMARY
+
+       Module                         code   ro data   rw data
+       ------                         ----   -------   -------
+    .\
+       SH1106.o                       1228   455       1026   
+       MY_I2C.o                       412    0         0      
+       main.o                         184    98        0      
+       ti_msp_dl_config.o             280    2         0      
+       startup_mspm0g350x_ticlang.o   6      192       0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         2110   747       1026   
+                                                              
+    C:/ti/mspm0_sdk_2_12_00_08/source/ti/driverlib/lib/ticlang/m0p/mspm0g1x0x_g3x0x/driverlib.a
+       dl_i2c.o                       38     0         0      
+       dl_common.o                    10     0         0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         48     0         0      
+                                                              
+    C:\ti\ccs2050\ccs\tools\compiler\ti-cgt-armllvm_4.0.4.LTS\lib\armv6m-ti-none-eabi/c/libc.a
+       memcpy16.S.obj                 154    0         0      
+       copy_decompress_lzss.c.obj     124    0         0      
+       memset16.S.obj                 98     0         0      
+       autoinit.c.obj                 60     0         0      
+       boot_cortex_m.c.obj            40     0         0      
+       copy_decompress_none.c.obj     18     0         0      
+       copy_zero_init.c.obj           16     0         0      
+       exit.c.obj                     6      0         0      
+       pre_init.c.obj                 4      0         0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         520    0         0      
+                                                              
+    C:\ti\ccs2050\ccs\tools\compiler\ti-cgt-armllvm_4.0.4.LTS\lib\armv6m-ti-none-eabi/c/libsysbm.a
+       hostexit.c.obj                 4      0         0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         4      0         0      
+                                                              
+    C:\ti\ccs2050\ccs\tools\compiler\ti-cgt-armllvm_4.0.4.LTS\lib\armv6m-ti-none-eabi/libclang_rt.builtins.a
+       aeabi_memset.S.obj             12     0         0      
+       aeabi_memcpy.S.obj             8      0         0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         20     0         0      
+                                                              
+       Stack:                         0      0         512    
+       Linker Generated:              0      42        0      
+    +--+------------------------------+------+---------+---------+
+       Grand Total:                   2702   789       1538   
+
+
+LINKER GENERATED COPY TABLES
+
+__TI_cinit_table @ 00000da4 records: 2, size/record: 8, table size: 16
+	.bss: load addr=00000d94, load size=00000008 bytes, run addr=20200000, run size=00000400 bytes, compression=zero_init
+	.data: load addr=00000d9c, load size=00000006 bytes, run addr=20200400, run size=00000002 bytes, compression=lzss
+
+
+LINKER GENERATED HANDLER TABLE
+
+__TI_handler_table @ 00000d88 records: 3, size/record: 4, table size: 12
+	index: 0, handler: __TI_decompress_lzss
+	index: 1, handler: __TI_decompress_none
+	index: 2, handler: __TI_zero_init
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+address   name                          
+-------   ----                          
+0000084b  ADC0_IRQHandler               
+0000084b  ADC1_IRQHandler               
+0000084b  AES_IRQHandler                
+00000b4a  C$$EXIT                       
+0000084b  CANFD0_IRQHandler             
+0000084b  DAC0_IRQHandler               
+00000b31  DL_Common_delayCycles         
+00000a95  DL_I2C_setClockConfig         
+0000084b  DMA_IRQHandler                
+0000084b  Default_Handler               
+0000084b  GROUP0_IRQHandler             
+0000084b  GROUP1_IRQHandler             
+00000b4b  HOSTexit                      
+0000084b  HardFault_Handler             
+0000084b  I2C0_IRQHandler               
+0000084b  I2C1_IRQHandler               
+00000329  I2C_Write                     
+0000084b  NMI_Handler                   
+00000abd  OLED_Clear                    
+000000c1  OLED_Init                     
+000006fd  OLED_Print                    
+00000ad5  OLED_SetCursor                
+000004c5  OLED_Update                   
+0000084b  PendSV_Handler                
+0000084b  RTC_IRQHandler                
+00000b4f  Reset_Handler                 
+0000084b  SPI0_IRQHandler               
+0000084b  SPI1_IRQHandler               
+0000084b  SVC_Handler                   
+00000a41  SYSCFG_DL_GPIO_init           
+0000092d  SYSCFG_DL_I2C_0_init          
+00000989  SYSCFG_DL_SYSCTL_init         
+00000aed  SYSCFG_DL_init                
+00000a0d  SYSCFG_DL_initPower           
+0000084b  SysTick_Handler               
+0000084b  TIMA0_IRQHandler              
+0000084b  TIMA1_IRQHandler              
+0000084b  TIMG0_IRQHandler              
+0000084b  TIMG12_IRQHandler             
+0000084b  TIMG6_IRQHandler              
+0000084b  TIMG7_IRQHandler              
+0000084b  TIMG8_IRQHandler              
+0000084b  UART0_IRQHandler              
+0000084b  UART1_IRQHandler              
+0000084b  UART2_IRQHandler              
+0000084b  UART3_IRQHandler              
+20208000  __STACK_END                   
+00000200  __STACK_SIZE                  
+00000000  __TI_ATRegion0_region_sz      
+00000000  __TI_ATRegion0_src_addr       
+00000000  __TI_ATRegion0_trg_addr       
+00000000  __TI_ATRegion1_region_sz      
+00000000  __TI_ATRegion1_src_addr       
+00000000  __TI_ATRegion1_trg_addr       
+00000000  __TI_ATRegion2_region_sz      
+00000000  __TI_ATRegion2_src_addr       
+00000000  __TI_ATRegion2_trg_addr       
+00000da4  __TI_CINIT_Base               
+00000db4  __TI_CINIT_Limit              
+00000db4  __TI_CINIT_Warm               
+00000d88  __TI_Handler_Table_Base       
+00000d94  __TI_Handler_Table_Limit      
+000009d1  __TI_auto_init_nobinit_nopinit
+0000084d  __TI_decompress_lzss          
+00000b01  __TI_decompress_none          
+ffffffff  __TI_pprof_out_hndl           
+ffffffff  __TI_prof_data_size           
+ffffffff  __TI_prof_data_start          
+00000000  __TI_static_base__            
+00000b13  __TI_zero_init                
+00000b25  __aeabi_memclr                
+00000b25  __aeabi_memclr4               
+00000b25  __aeabi_memclr8               
+00000b3d  __aeabi_memcpy                
+00000b3d  __aeabi_memcpy4               
+00000b3d  __aeabi_memcpy8               
+ffffffff  __binit__                     
+UNDEFED   __mpu_init                    
+20207e00  __stack                       
+20200000  __start___llvm_prf_bits       
+20200000  __start___llvm_prf_cnts       
+20200000  __stop___llvm_prf_bits        
+20200000  __stop___llvm_prf_cnts        
+00000a6d  _c_int00_noargs               
+UNDEFED   _system_post_cinit            
+00000b53  _system_pre_init              
+00000b45  abort                         
+ffffffff  binit                         
+00000000  interruptVectors              
+00000645  main                          
+000007b1  memcpy                        
+000008c9  memset                        
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+address   name                          
+-------   ----                          
+00000000  __TI_ATRegion0_region_sz      
+00000000  __TI_ATRegion0_src_addr       
+00000000  __TI_ATRegion0_trg_addr       
+00000000  __TI_ATRegion1_region_sz      
+00000000  __TI_ATRegion1_src_addr       
+00000000  __TI_ATRegion1_trg_addr       
+00000000  __TI_ATRegion2_region_sz      
+00000000  __TI_ATRegion2_src_addr       
+00000000  __TI_ATRegion2_trg_addr       
+00000000  __TI_static_base__            
+00000000  interruptVectors              
+000000c1  OLED_Init                     
+00000200  __STACK_SIZE                  
+00000329  I2C_Write                     
+000004c5  OLED_Update                   
+00000645  main                          
+000006fd  OLED_Print                    
+000007b1  memcpy                        
+0000084b  ADC0_IRQHandler               
+0000084b  ADC1_IRQHandler               
+0000084b  AES_IRQHandler                
+0000084b  CANFD0_IRQHandler             
+0000084b  DAC0_IRQHandler               
+0000084b  DMA_IRQHandler                
+0000084b  Default_Handler               
+0000084b  GROUP0_IRQHandler             
+0000084b  GROUP1_IRQHandler             
+0000084b  HardFault_Handler             
+0000084b  I2C0_IRQHandler               
+0000084b  I2C1_IRQHandler               
+0000084b  NMI_Handler                   
+0000084b  PendSV_Handler                
+0000084b  RTC_IRQHandler                
+0000084b  SPI0_IRQHandler               
+0000084b  SPI1_IRQHandler               
+0000084b  SVC_Handler                   
+0000084b  SysTick_Handler               
+0000084b  TIMA0_IRQHandler              
+0000084b  TIMA1_IRQHandler              
+0000084b  TIMG0_IRQHandler              
+0000084b  TIMG12_IRQHandler             
+0000084b  TIMG6_IRQHandler              
+0000084b  TIMG7_IRQHandler              
+0000084b  TIMG8_IRQHandler              
+0000084b  UART0_IRQHandler              
+0000084b  UART1_IRQHandler              
+0000084b  UART2_IRQHandler              
+0000084b  UART3_IRQHandler              
+0000084d  __TI_decompress_lzss          
+000008c9  memset                        
+0000092d  SYSCFG_DL_I2C_0_init          
+00000989  SYSCFG_DL_SYSCTL_init         
+000009d1  __TI_auto_init_nobinit_nopinit
+00000a0d  SYSCFG_DL_initPower           
+00000a41  SYSCFG_DL_GPIO_init           
+00000a6d  _c_int00_noargs               
+00000a95  DL_I2C_setClockConfig         
+00000abd  OLED_Clear                    
+00000ad5  OLED_SetCursor                
+00000aed  SYSCFG_DL_init                
+00000b01  __TI_decompress_none          
+00000b13  __TI_zero_init                
+00000b25  __aeabi_memclr                
+00000b25  __aeabi_memclr4               
+00000b25  __aeabi_memclr8               
+00000b31  DL_Common_delayCycles         
+00000b3d  __aeabi_memcpy                
+00000b3d  __aeabi_memcpy4               
+00000b3d  __aeabi_memcpy8               
+00000b45  abort                         
+00000b4a  C$$EXIT                       
+00000b4b  HOSTexit                      
+00000b4f  Reset_Handler                 
+00000b53  _system_pre_init              
+00000d88  __TI_Handler_Table_Base       
+00000d94  __TI_Handler_Table_Limit      
+00000da4  __TI_CINIT_Base               
+00000db4  __TI_CINIT_Limit              
+00000db4  __TI_CINIT_Warm               
+20200000  __start___llvm_prf_bits       
+20200000  __start___llvm_prf_cnts       
+20200000  __stop___llvm_prf_bits        
+20200000  __stop___llvm_prf_cnts        
+20207e00  __stack                       
+20208000  __STACK_END                   
+ffffffff  __TI_pprof_out_hndl           
+ffffffff  __TI_prof_data_size           
+ffffffff  __TI_prof_data_start          
+ffffffff  __binit__                     
+ffffffff  binit                         
+UNDEFED   __mpu_init                    
+UNDEFED   _system_post_cinit            
+
+[92 symbols]

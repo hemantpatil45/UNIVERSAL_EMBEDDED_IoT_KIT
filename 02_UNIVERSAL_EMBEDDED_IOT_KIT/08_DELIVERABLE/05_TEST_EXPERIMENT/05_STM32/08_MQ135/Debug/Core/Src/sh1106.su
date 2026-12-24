@@ -1,0 +1,11 @@
+../Core/Src/sh1106.c:98:26:sh1106_write_cmd	32	static
+../Core/Src/sh1106.c:105:26:sh1106_write_data	32	static
+../Core/Src/sh1106.c:112:23:lookup_glyph	24	static
+../Core/Src/sh1106.c:123:6:SH1106_Init	16	static
+../Core/Src/sh1106.c:168:6:SH1106_Fill	16	static
+../Core/Src/sh1106.c:173:6:SH1106_DrawPixel	24	static
+../Core/Src/sh1106.c:189:6:SH1106_DrawHLine	32	static
+../Core/Src/sh1106.c:196:6:SH1106_DrawChar	40	static
+../Core/Src/sh1106.c:214:6:SH1106_DrawText	32	static
+../Core/Src/sh1106.c:224:6:SH1106_DrawCenteredText	24	static
+../Core/Src/sh1106.c:231:6:SH1106_Update	16	static
